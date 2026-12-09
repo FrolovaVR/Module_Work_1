@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>О нас — Клуб любителей собак</title>
+    <style>
+        a:hover {
+            background-color: rgba(150, 2, 255, 0.5);
+        }
+
+        a.active {
+            color: rgb(140, 0, 54);
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<a id="up"></a>
+
+<h1>Разделы</h1>
+<ul>
+    <li> <a href='main.html'> Главная страница </a> </li>
+    <li> <a href='info.html' > О нас </a> </li>
+    <li> <a href='test_img.html'> Фото </a> </li>
+    <li> <a href="form.html"> Заявки </a> </li>
+    <li> <a href='passport.html'> Паспорт </a> </li>
+    <li> <a href='table.html'> Таблица </a> </li>
+    <li> <a href='task.html' class="active"> Задача </a> </li>
+    <li> <a href='DOM.html'> Считывание из DOM </a> </li>
+    <li> <a href="https://doglovers76.orgs.biz/" target="_blank"> Наши коллеги </a> </li>
+    <li> <a href="https://doglovers76.orgs.biz/" target="_blank"><img src="images/icon.jpg" width="40" height="40" alt="Логотип клуба"></a></li>
+</ul>
+
+
+    <p name="formulation"> <b>Формулировка задачи:</b> Даны вещественные числа: X, Y, Z. Определить, существует ли треугольник с такими длинами сторон и, если существует, будет ли он прямоугольным.</p>
+    <form id="UserEnter" name="UserEnter">
+        <ul>
+            <li>X: <input id="X" name="X" type="number" step="any" value="3"></li>
+            <li>Y: <input id="Y" name="Y" type="number" step="any" value="4"></li>
+            <li>Z: <input id="Z" name="Z" type="number" step="any" value="5"></li>
+       <li>Результат решения задачи: <output id="result" style="text-decoration: underline;">не определен</output></li>     
+            <li>действие: <input id="check" type="button" value="Проверить"></li>
+        </ul>
+    </form>
+
+<script src="./js/task.js"></script>
+
+</body></html>

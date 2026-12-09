@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Фото — Клуб любителей собак</title>
+    <style>
+        a:hover {
+            background-color: rgba(255, 2, 196, 0.3);
+        }
+
+        a.active {
+            color: rgb(140, 0, 54);
+            font-weight: bold;
+        }
+
+        .gallery-item {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .gallery-item a {
+            display: inline-block;
+            border: 2px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        .gallery-item a:hover {
+            border-color: rgb(140, 0, 54);
+            background-color: transparent; 
+        }
+
+        .caption {
+            font-style: italic;
+            color: #555;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<a id="up"></a>
+
+<h1>Разделы</h1>
+<ul>
+    <li> <a href='main.html'> Главная страница </a> </li>
+    <li> <a href='info.html'> О нас </a> </li>
+    <li> <a href='test_img.html' class="active"> Фото </a> </li>
+    <li> <a href="form.html"> Заявки </a> </li>
+    <li> <a href='passport.html'> Паспорт </a> </li>
+    <li> <a href='table.html'> Таблица </a> </li>
+    <li> <a href='task.html'> Задача </a> </li>
+    <li> <a href='DOM.html'> Считывание из DOM </a> </li>
+    <li> <a href="https://doglovers76.orgs.biz/" target="_blank"> Наши коллеги </a> </li>
+    <li> <a href="https://doglovers76.orgs.biz/" target="_blank"><img src="images/icon.jpg" width="40" height="40" alt="Логотип клуба"></a></li>
+</ul>
+
+<hr>
+
+<h2 align="center">Наши любимцы</h2>
+<p align="center">Нажмите на миниатюру, чтобы открыть фотографию в полном размере в новой вкладке.</p>
+
+<div class="gallery-item">
+    <a href="images/dog_full.jpg" target="_blank">
+        <img src="images/dog_thumb.jpg" width="100" alt="Нажмите, чтобы увеличить фото лабрадора">
+    </a>
+    <div class="caption"> На мальдивах</div>
+</div>
+
+<div class="gallery-item">
+    <a href="images/husky_full.jpg" target="_blank">
+        <img src="images/husky_thumb.jpg" width="100" alt="Нажмите, чтобы увеличить фото хаски">
+    </a>
+    <div class="caption">Хаски Алтай</div>
+</div>
+
+<div class="gallery-item">
+    <a href="images/dog3_full.jpg" target="_blank">
+        <img src="images/dog3_thumb.jpg" width="100" alt="Нажмите, чтобы увеличить фото корги">
+    </a>
+    <div class="caption"> Бобик </div>
+</div>
+
+<hr>
+
+<h3>Правила публикации фото в галерее клуба:</h3>
+<ul>
+    <li>Фотографии должны быть хорошего качества.</li>
+    <li>На фото должны быть только собаки членов клуба.</li>
+    <li>Перед публикацией снимки согласовываются с администратором.</li>
+</ul>
+
+<a href="test_img.html#up">Перейти вверх</a>
+<a href="test_img.html#up"><img src="images/up.png" alt="Вверх" width="20"></a>
+
+</body>
+</html>

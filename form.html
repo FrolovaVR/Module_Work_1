@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Заявки — Клуб любителей собак</title>
+    <style>
+        a:hover {
+            background-color: rgba(255, 2, 196, 0.3);
+        }
+
+        a.active {
+            color: rgb(140, 0, 54);
+            font-weight: bold;
+        }
+        
+        .form-container {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            width: fit-content;
+        }
+    </style>
+</head>
+<body> 
+
+<a id="up"></a>
+
+<h1>Разделы</h1>
+<ul>
+    <li> <a href='main.html'> Главная страница </a> </li>
+    <li> <a href='info.html'> О нас </a> </li>
+    <li> <a href='test_img.html'> Фото </a> </li>
+    <li> <a href="form.html" class="active"> Заявки </a> </li>
+    <li> <a href='passport.html'> Паспорт </a> </li>
+    <li> <a href='table.html'> Таблица </a> </li>
+    <li> <a href='task.html'> Задача </a> </li>
+    <li> <a href='DOM.html'> Считывание из DOM </a> </li>
+    <li> <a href="https://doglovers76.orgs.biz/" target="_blank"> Наши коллеги </a> </li>
+    <li> <a href="https://doglovers76.orgs.biz/" target="_blank"><img src="images/icon.jpg" width="40" height="40" alt="Логотип клуба"></a></li>
+</ul>
+
+<hr>
+
+<div class="form-container">
+    <h2>Форма 1: Заявка на вступление в клуб</h2>
+    <form action="https://www.google.com" id="UserEnter1" name="UserEnter1" target="_blank">
+        <p> Введите ваше ФИО: <input type="text" name="fio" placeholder="Иванов Иван" required></p>
+        <p> Введите вашу группу (секцию): <input type="text" name="group" placeholder="Например, аджилити"></p>
+        <p> Введите ваш возраст: <input type="number" name="age" min="14" max="100" value="18"></p>
+        <p> Введите ваш номер телефона: <input type="tel" name="phone" placeholder="+7 (999) 123-45-67"></p>
+        <p> Введите вашу электронную почту: <input type="email" name="email" placeholder="mail@example.com"></p>
+        <p>Укажите дату подачи заявки: <input name="user_date" type="date" value="2024-01-01"></p>
+        <p>
+            <input type="submit" value="Отправить">
+            <input type="reset" value="Очистить">
+        </p>
+    </form>
+</div>
+
+<div class="form-container">
+    <h2>Форма 2: Анкета вашего питомца</h2>
+    <form action="https://www.google.com" id="UserEnter2" name="UserEnter2" target="_blank">
+        <p> Кличка собаки: <input type="text" name="dog_name" value="Бобик"></p>
+        <p> Возраст собаки (лет): <input type="number" name="dog_age" min="0" max="30" value="3"></p>
+        
+        <p><b>Размер породы:</b><br>
+            <input type="radio" name="breed_size" value="large" checked> Крупная<br>
+            <input type="radio" name="breed_size" value="medium"> Средняя<br>
+            <input type="radio" name="breed_size" value="small"> Мелкая
+        </p>
+        
+        <p><b>Требуются ли дополнительные услуги:</b><br>
+            <input type="checkbox" name="services" value="training" checked> Дрессировка<br>
+            <input type="checkbox" name="services" value="grooming"> Груминг (стрижка)<br>
+            <input type="checkbox" name="services" value="vet"> Ветеринарное сопровождение
+        </p>
+
+        <p>Количество прогулок в день: <input type="number" name="walks_count" min="1" max="10" value="2"></p>
+
+        <p>Уровень активности питомца (от 1 до 100): <input name="activity" type="range" value="50"></p>
+
+        <p>Пароль для личного кабинета: <input name="password" size="15" type="password" value="" required></p>
+        
+        <p>Дата рождения собаки: <input name="dog_birthdate" type="date" value="2021-05-15"></p>
+        
+        <p>Комментарий (особенности характера):<br>
+            <textarea name="comment" cols="40" rows="3">Моя собака очень дружелюбная...</textarea>
+        </p>
+        
+        <input type="hidden" name="user_id" value="12345">
+
+        <p>
+            <input type="submit" value="Отправить">
+            <input type="reset" value="Очистить">
+        </p>
+    </form>
+</div>
+
+</body>
+</html>

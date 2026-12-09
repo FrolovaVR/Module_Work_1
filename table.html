@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Таблица пород — Клуб любителей собак</title>
+    <style>
+        a:hover {
+            background-color: rgba(255, 2, 196, 0.3);
+        }
+
+        a.active {
+            color: rgb(140, 0, 54);
+            font-weight: bold;
+        }
+
+        .dog-table {
+            background-image: url('images/table_bg.avif'); 
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            border: 3px solid #8c0036; 
+            border-collapse: separate;
+            border-spacing: 10px;
+            width: 700px;
+            margin: 20px auto;
+            color: #000; 
+        }
+
+        .dog-table td {
+            background-color: rgba(255, 255, 255, 0.85); 
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+
+        .dog-table td.no-bg {
+            background-color: transparent;
+            border: none;
+        }
+
+        .caption {
+            font-size: 14px;
+            color: #555;
+            text-align: center;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<a id="up"></a>
+
+<h1>Разделы</h1>
+<ul>
+    <li> <a href='main.html'> Главная страница </a> </li>
+    <li> <a href='info.html'> О нас </a> </li>
+    <li> <a href='test_img.html'> Фото </a> </li>
+    <li> <a href="form.html"> Заявки </a> </li>
+    <li> <a href='passport.html'> Паспорт </a> </li>
+    <li> <a href='table.html' class="active"> Таблица </a> </li>
+    <li> <a href='task.html'> Задача </a> </li>
+    <li> <a href='DOM.html'> Считывание из DOM </a> </li>
+    <li> <a href="https://doglovers76.orgs.biz/" target="_blank"> Наши коллеги </a> </li>
+    <li> <a href="https://doglovers76.orgs.biz/" target="_blank"><img src="images/icon.jpg" width="40" height="40" alt="Логотип клуба"></a></li>
+</ul>
+
+<hr>
+
+<h2 align="center">Породы собак в нашем клубе</h2>
+
+<table class="dog-table">
+    <tr height="100">
+        <td align="center" valign="top" width="150">
+            <img src="images/puppy.jpg" height="80" alt="Щенок" style="border-radius: 10px;"><br>
+            <div class="caption">Наш талисман</div>
+        </td>
+        
+        <td></td>
+        
+        <td background="images/paw_pattern.png" width="200">
+            <b><span style="background-color: rgba(255, 255, 255, 0.8); padding: 2px 6px; border-radius: 4px;"> Фон с лапками </span></b>
+        </td>
+    </tr>
+<!--color: #b07500;-->
+    <tr height="40">
+        <td colspan="3" align="center">
+            <h3>Сравнение популярных пород</h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="400" height="200" valign="top">
+            <p><b>Лабрадор-ретривер</b> — одна из самых популярных пород в мире. Отличается добродушием и отличным нюхом. Подробнее о породе можно прочитать на <a href="https://ru.wikipedia.org/wiki/Лабрадор-ретривер" target="_blank">Википедии</a>.</p>
+            <p>Также у нас есть страница с <a href="test_img.html">фотографиями</a> наших выпускников.</p>
+        </td>
+        <td colspan="2" bgcolor="#d9edf7">
+            <b>Коротко о главном:</b><br>
+            Вес: 25-36 кг<br>
+            Рост: 54-57 см<br>
+            Характер: Дружелюбный
+        </td>
+    </tr>
+
+    <tr>
+        <td width="50%" valign="top">
+            <table border="1" width="100%" cellspacing="0" cellpadding="5" style="background-color: white;">
+                <tr>
+                    <td><img src="images/husky_thumb.jpg" alt="Хаски" width="80" height="80"></td>
+                    <td>Хаски</td>
+                </tr>
+                <tr>
+                    <td><b>Корги</b></td>
+                    <td><a href="https://ru.wikipedia.org/wiki/Вельш-корги" target="_blank">О породе</a></td>
+                </tr>
+            </table>
+        </td>
+
+        <td colspan="2" align="right" valign="middle">
+            <img src="images/big_dog.jpg" alt="Собака крупным планом" width="300" style="border: 2px solid #8c0036;">
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>
